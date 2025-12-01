@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="24dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:text="Add Ingredient" android:textSize="20sp" android:layout_marginBottom="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <EditText android:id="@+id/ingredientName" android:hint="Name (eg. Milk)" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:id="@+id/quantity" android:hint="Quantity (number)" android:inputType="numberDecimal" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:id="@+id/unit" android:hint="Unit (eg. L, g)" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <Button android:id="@+id/btnSave" android:text="Save" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

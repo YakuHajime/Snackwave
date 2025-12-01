@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/snackwave_1"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/snackwave_1_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SnackWave">
+
+        <!-- 🔥 Splash Screen (NEW Launcher Activity) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SnackWave">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- AddIngredientActivity -->
+        <activity android:name=".AddIngredientActivity" />
+
+        <!-- IngredientsActivity -->
+        <activity android:name=".IngredientsActivity" />
+
+        <!-- RegisterActivity -->
+        <activity android:name=".RegisterActivity" />
+
+        <!-- LoginActivity -->
+        <activity android:name=".LoginActivity" />
+
+        <!-- RecipeActivity -->
+        <activity android:name=".RecipeActivity" />
+
+        <!-- MainActivity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.SnackWave" />
+    </application>
+
+</manifest>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787472766414",
+    "project_id": "snackwave1",
+    "storage_bucket": "snackwave1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787472766414:android:796ebe79526278c213479f",
+        "android_client_info": {
+          "package_name": "com.example.snackwave"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtrawrERxwMUq6NtXxH14T8oNV7poCYxE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
